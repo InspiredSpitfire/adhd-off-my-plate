@@ -2,6 +2,11 @@
 
 All notable changes to this plugin. Dates are release dates.
 
+## [0.2.5] - 2026-12-04 (directory edition)
+
+### Fixed
+- The directory refused 0.2.4 because it shipped `.claude/CLAUDE.md`, a file an AI agent may take as its own instructions. The maintainer notes moved to `MAINTAINING.md`; this edition ships no `.claude/` folder. No skill, command, agent, or rule changed.
+
 ## [0.2.4] - 2026-11-21 (directory edition)
 
 ### Changed

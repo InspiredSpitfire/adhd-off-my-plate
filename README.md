@@ -6,7 +6,7 @@ Here's the thing about every productivity tool you've ever rage-quit. You hand i
 
 A chief of staff does the opposite. You dump everything on the desk, and they hand you back **less**: the three things that matter, the one thing to do next, what they've already taken care of, and what you can stop pretending you're going to do. This plugin is that, for a brain that needs it most and gets it least.
 
-> Status: v0.2.4 (2026-11-21), the directory edition. The skills and rules were built, smoke-tested on the sample dump, and independently reviewed through three passes to PASS on the scripted edition, with a first live run on a real inbox and calendar 2026-10-22 ([REVIEW.md](REVIEW.md)). This edition's written checks were reviewed against the scripts on the example files on 2026-11-21; they have not had a live run of their own.
+> Status: v0.2.5 (2026-12-04), the directory edition. The skills and rules were built, smoke-tested on the sample dump, and independently reviewed through three passes to PASS on the scripted edition, with a first live run on a real inbox and calendar 2026-10-22 ([REVIEW.md](REVIEW.md)). This edition's written checks were reviewed against the scripts on the example files on 2026-11-21; they have not had a live run of their own.
 >
 > **Two editions.** This one is all Markdown: no scripts, so it runs anywhere Claude does, Cowork and Duet included, and it is the one in the Claude plugin directory. Every check is a written procedure Claude follows step by step. The [scripted edition](https://github.com/InspiredSpitfire/adhd-off-my-plate) on GitHub's main branch does the same counting in code (a lint script, a due-date counter, a repeat finder) and adds a scheduler example and a Duet sandbox. Same skills, same Plate.
 
