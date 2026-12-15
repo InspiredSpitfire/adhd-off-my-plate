@@ -223,6 +223,25 @@ What it stores: the Plate, its history, notes, drafts, and tables, as plain Mark
 
 What leaves your machine: only what Claude itself processes under your Claude account, and the drafts your connectors save in your own accounts. Nothing goes to the plugin's author. No telemetry, no analytics, no accounts. None of its scripts open a network connection; the optional morning script, sandbox, and straight-talk eval start `claude` on your own login.
 
+### In ChatGPT and Codex
+
+This part covers the ChatGPT and Codex version. Everything else in this section describes the Claude version.
+
+**What it reads:** what you paste or attach in the conversation, the plugin's own instructions, and, only if you say so, the plugin's notes in one folder and the parts of your connected mail or calendar the job needs. That can include names, email text, appointments, to-dos, and amounts owed. You can paste just the parts that matter and take private details out first. It is told to skip things like one-time codes, bank statements, ID documents, and health records, and to leave passwords, account numbers, and medical details out of what it writes.
+
+**Why:** to sort your list, work out your real hours, find what fell through, and write drafts. Nothing else.
+
+**Who gets it:** nothing goes to the plugin's author. The plugin has no server, no database, no account, no telemetry, and no analytics. Your conversation is handled by OpenAI under your account and [OpenAI's privacy policy](https://openai.com/policies/privacy-policy/). Any app you connect follows its own policy.
+
+**How long it is kept:**
+- By the plugin's author: never collected, so never kept.
+- In ChatGPT: a saved chat stays until you delete it. OpenAI says deleted chats are scheduled for permanent deletion within 30 days, with exceptions such as security and legal obligations. Files you upload can follow different rules. [OpenAI's retention page](https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt) has the details, and a work or school account may have its own.
+- In Codex, signed in with ChatGPT: OpenAI's own terms and [privacy policy](https://openai.com/policies/privacy-policy/) decide how long your content is kept. The time depends on the kind of data, how it is used, and your settings, and we did not find a separate figure for Codex (checked December 15, 2026). OpenAI's [Codex help page](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) says which terms apply. Work that runs on your own computer can also leave session files there until you remove them.
+- Your carry-over note, and files in a folder you chose: until you delete them.
+- A draft you asked it to save in your mail app: it stays in that account, where you can edit, send, or delete it. How long your mail provider keeps it is up to that provider and your settings.
+
+**What you control:** delete the chat, delete your note or folder, disconnect an app in your ChatGPT or Codex settings, or uninstall the plugin. The author holds none of your data, so there is nothing to request from us. Questions: open an issue on this repository, and leave private details out of it because issues are public.
+
 ## What it will not do
 
 Send, reply, post, pay, book, cancel, sign, or delete. Invent a deadline. Give you five options. Lecture you about consistency. Make a medical claim; brain states are a way to size a day, not a diagnosis.
