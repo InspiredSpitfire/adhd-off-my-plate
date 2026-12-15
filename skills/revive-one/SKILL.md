@@ -5,7 +5,7 @@ description: Picks one unfinished project from the registry, diagnoses in one cl
 
 # Revive one
 
-Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (§8, reviving), then `plate/projects.md`, `plate/graveyard.md`, and today's brain state.
+Read `RULES.md` at the plugin root first (the folder that holds `skills/`, two levels above this skill's base directory; see §8, reviving), then `plate/projects.md`, `plate/graveyard.md`, and today's brain state.
 
 ## Pick one
 

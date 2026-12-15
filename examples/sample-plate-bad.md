@@ -3,7 +3,7 @@
 ## Off my plate
 - [ ] Reply to Jordan and send the workshop outline · gate: AUTO · Gmail
 - [ ] Summarize the co-op thread · plate/plate.md
-- [ ] Cancel the Figma seat · gate: DRAFT · figma.com
+- [ ] Cancel the Figma seat · gate: DRAFT · Figma
 
 ## Keep
 1. Send the agency invoice.

@@ -5,7 +5,7 @@ description: Turns an inbox into commitments, requests, decisions, deadlines, an
 
 # Inbox sweep
 
-Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first, then `plate/config.md` (people who matter, standing no's) and `plate/waiting-on.md`.
+Read `RULES.md` at the plugin root first (the folder that holds `skills/`, two levels above this skill's base directory), then `plate/config.md` (people who matter, standing no's) and `plate/waiting-on.md`.
 
 ## What you read
 

@@ -5,7 +5,7 @@ description: Turns a calendar into the number of real working hours the human ac
 
 # Calendar reality
 
-Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (especially §6, capacity is arithmetic), then `plate/config.md` for waking hours, life anchors, and the standing-no list.
+Read `RULES.md` at the plugin root first (the folder that holds `skills/`, two levels above this skill's base directory; see especially §6, capacity is arithmetic), then `plate/config.md` for waking hours, life anchors, and the standing-no list.
 
 ## The arithmetic
 

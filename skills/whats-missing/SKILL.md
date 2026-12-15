@@ -5,7 +5,7 @@ description: The gap finder. Cross-references the brain dump, the inbox, the cal
 
 # What's missing
 
-Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (§9, evidence labels), then every workspace file. This skill is only as good as the cross-reference, so read all of it.
+Read `RULES.md` at the plugin root first (the folder that holds `skills/`, two levels above this skill's base directory; see §9, evidence labels), then every workspace file. This skill is only as good as the cross-reference, so read all of it.
 
 ## Start with the counts
 

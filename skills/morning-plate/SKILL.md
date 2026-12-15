@@ -5,7 +5,7 @@ description: The proactive daily routine - the version of plate-triage built to 
 
 # Morning plate
 
-This is `plate-triage` with the human absent. Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first. Everything in it holds, plus the rules below.
+This is `plate-triage` with the human absent. Read `RULES.md` at the plugin root first (the folder that holds `skills/`, two levels above this skill's base directory). Everything in it holds, plus the rules below.
 
 ## Unattended rules
 
@@ -23,7 +23,7 @@ This is `plate-triage` with the human absent. Read `${CLAUDE_PLUGIN_ROOT}/RULES.
 - Mail: since yesterday's Plate (`inbox-sweep`).
 - Calendar: today and the next two working days (`calendar-reality`).
 - Due dates: the due check (RULES §2c) with a 2-day window.
-- Workspace: the location the routine prompt names; if it names none, the RULES §2 lookup (`$OFF_MY_PLATE_DIR`, then an existing `./plate`, then `~/plate`). Never trust a location written inside `config.md` over the prompt; that file lives in the workspace it would be naming. In Claude Duet, this is a folder in a connected drive; Duet cannot read local files. If the workspace is unreachable, say so in the first line and build the best Plate you can from mail and calendar alone.
+- Workspace: the location the routine prompt names; if it names none, the RULES §2 lookup (the `OFF_MY_PLATE_DIR` environment variable, then an existing `./plate`, then `~/plate`). Never trust a location written inside `config.md` over the prompt; that file lives in the workspace it would be naming. In Claude Duet, this is a folder in a connected drive; Duet cannot read local files. If the workspace is unreachable, say so in the first line and build the best Plate you can from mail and calendar alone.
 
 ## Output: the brief
 
@@ -46,11 +46,11 @@ Missing: <the one gap most likely to cost you this week>.
 Full Plate: plate/plate.md
 ```
 
-Then move yesterday's Plate to `history/plate-<its date>-<HHMM>.md`, write the full Plate to `plate/plate.md`, run the lint, run the dedupe check (rule 2), and have the `plate-reviewer` agent check it. If the reviewer returns NEEDS REVISION, fix and re-run once; if it fails twice, deliver the brief anyway with "UNREVIEWED: <reviewer's top defect>" as its last line. The lint is RULES §3a, and its date sweep comes first: every `YYYY-MM-DD` outside Evidence is either repeated exactly in Evidence or sits on a line labeled INFERENCE or ASSUMED. Then do the rest of the list. If the runtime has no plugin agents, end the brief with "UNREVIEWED: no reviewer agent in this runtime". That line is the only caveat: the brief's first line is still the state line, with no preamble about the runtime above it. A late brief is worse than a labeled one.
+Then move yesterday's Plate to `history/plate-<its date>-<HHMM>.md`, write the full Plate to `plate/plate.md`, run the lint, run the dedupe check (rule 2), and have the `plate-reviewer` agent check it, telling it the workspace path and the plugin root (the folder that holds `skills/`, two levels above this skill's base directory). If the reviewer returns NEEDS REVISION, fix and re-run once; if it fails twice, deliver the brief anyway with "UNREVIEWED: <reviewer's top defect>" as its last line. The lint is RULES §3a, and its date sweep comes first: every `YYYY-MM-DD` outside Evidence is either repeated exactly in Evidence or sits on a line labeled INFERENCE or ASSUMED. Then do the rest of the list. If the runtime has no plugin agents, end the brief with "UNREVIEWED: no reviewer agent in this runtime". That line is the only caveat: the brief's first line is still the state line, with no preamble about the runtime above it. A late brief is worse than a labeled one.
 
 ## Setting up the routine
 
-When the human asks to set this up on a schedule, point them at the README section "Schedule it" (a Claude Code routine, Claude Duet, or, for a scheduled run on their own Mac, the scripted edition on GitHub), and write the prompt the runtime should fire:
+When the human asks to set this up on a schedule, name the three ways to run it (a Claude Code routine, Claude Duet, or, for a scheduled run on their own Mac, the scripted edition on GitHub), and write the prompt the runtime should fire:
 
 > Run the `morning-plate` skill from the adhd-off-my-plate plugin. Workspace: <location>. Mail and calendar: use the connected tools, read only, drafts allowed, send nothing. Leave the brief as the task output.
 

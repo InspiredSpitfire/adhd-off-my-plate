@@ -6,7 +6,7 @@ Here's the thing about every productivity tool you've ever rage-quit. You hand i
 
 A chief of staff does the opposite. You dump everything on the desk, and they hand you back **less**: the three things that matter, the one thing to do next, what they've already taken care of, and what you can stop pretending you're going to do. This plugin is that, for a brain that needs it most and gets it least.
 
-> Status: v0.2.5 (2026-12-04), the directory edition. The skills and rules were built, smoke-tested on the sample dump, and independently reviewed through three passes to PASS on the scripted edition, with a first live run on a real inbox and calendar 2026-10-22 ([REVIEW.md](REVIEW.md)). This edition's written checks were reviewed against the scripts on the example files on 2026-11-21; they have not had a live run of their own.
+> Status: v0.2.6 (2026-12-15), the directory edition. The skills and rules were built, smoke-tested on the sample dump, and independently reviewed through three passes to PASS on the scripted edition, with a first live run on a real inbox and calendar 2026-10-22 ([review history](https://github.com/InspiredSpitfire/adhd-off-my-plate/blob/main/REVIEW.md)). This edition's written checks were reviewed against the scripts on the example files on 2026-11-21; they have not had a live run of their own.
 >
 > **Two editions.** This one is all Markdown: no scripts, so it runs anywhere Claude does, Cowork and Duet included, and it is the one in the Claude plugin directory. Every check is a written procedure Claude follows step by step. The [scripted edition](https://github.com/InspiredSpitfire/adhd-off-my-plate) on GitHub's main branch does the same counting in code (a lint script, a due-date counter, a repeat finder) and adds a scheduler example and a Duet sandbox. Same skills, same Plate.
 
@@ -108,25 +108,13 @@ The local scheduled-run profile, which can lint itself, passed clean.
 
 Four clean check-ins is evidence, not proof. The sandbox is in the scripted edition if you want to add your own.
 
-## Install
+## Get it
 
 From the Claude plugin directory, once it is listed: search for ADHD: Off My Plate.
 
-The scripted edition, from GitHub, inside Claude Code:
+The scripted edition lives on [GitHub](https://github.com/InspiredSpitfire/adhd-off-my-plate).
 
-```
-/plugin marketplace add InspiredSpitfire/adhd-off-my-plate
-/plugin install adhd-off-my-plate@adhd-off-my-plate
-```
-
-Or from a terminal:
-
-```bash
-claude plugin marketplace add InspiredSpitfire/adhd-off-my-plate
-claude plugin install adhd-off-my-plate@adhd-off-my-plate
-```
-
-Then `/setup`. It makes your workspace at `~/plate`, never inside whatever project folder you happen to be standing in, keeps it out of git (when Claude can run a shell command), and asks the three questions that size every Plate. Skip any of them and it guesses, out loud.
+Once it's in, run `/setup`. It makes your workspace at `~/plate`, never inside whatever project folder you happen to be standing in, keeps it out of git (when Claude can run a shell command), and asks the three questions that size every Plate. Skip any of them and it guesses, out loud.
 
 ## Try it in 2 minutes
 
@@ -143,7 +131,7 @@ When it lands, swap the fake dump for your real one and connect mail and calenda
 
 `morning-plate` is built to run with nobody watching: no questions, assumptions labeled, AUTO and DRAFT work done, every NEEDS YOUR GO collected at the top of a phone-sized brief. Three ways to run it, most tested first.
 
-**1. On your own machine.** Use the [scripted edition](https://github.com/InspiredSpitfire/adhd-off-my-plate#schedule-it): it ships `morning.sh` and a launchd example, tested 2026-10-27 with Claude Code 2.1.310. A scheduled run on your own Mac needs a script to start it, and this edition ships none.
+**1. On your own machine.** Use the [scripted edition](https://github.com/InspiredSpitfire/adhd-off-my-plate#schedule-it): it ships a starter script and a scheduler example, tested 2026-10-27 with Claude Code 2.1.310. A scheduled run on your own Mac needs a script to start it, and this edition ships none.
 
 **2. A Claude Code routine in the cloud.** Not tested. A cloud routine cannot read `~/plate` on your machine, so the workspace has to live somewhere it can reach, the same constraint as Claude Duet.
 
@@ -151,17 +139,13 @@ When it lands, swap the fake dump for your real one and connect mail and calenda
 
 ## Verify
 
-```bash
-claude plugin validate . --strict --profile directory
-```
-
 The scripted edition's lint and self-tests run against the same `examples/`: `sample-plate.md` passes, `sample-plate-bad.md` fails with 13 planted defects. Run RULES §3a on either by hand and you should get the same answers.
 
 ## Privacy
 
 What it reads: what you paste into a Claude Code session, the plugin's own files, your workspace (`~/plate` unless you name another folder, including its history, notes, and drafts), any other folder or repo you point it at, and, only if you have connected them in Claude yourself, your mail and calendar through your own connectors. It reads mail and calendar; it never sends, replies, RSVPs, trashes, or deletes. Reply and decline drafts go into your mail connector's drafts folder or your workspace, and you send them.
 
-What it stores: the Plate, its history, notes, drafts, and tables, as plain Markdown in your workspace on your own disk (or the connected-drive folder you name for Claude Duet). Setup adds the workspace path to the `.gitignore` of a git repo that contains the workspace. Nothing else.
+What it stores: the Plate, its history, notes, drafts, and tables, as plain Markdown in your workspace on your own disk (or the connected-drive folder you name for Claude Duet). Setup adds the workspace path to the git ignore file of a git repo that contains the workspace. Nothing else.
 
 What leaves your machine: only what Claude itself processes under your Claude account, and the drafts your connectors save in your own accounts. Nothing goes to the plugin's author. No telemetry, no analytics, no accounts. It ships no scripts, so nothing in it opens a network connection.
 

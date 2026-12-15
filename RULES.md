@@ -24,13 +24,13 @@ plate/
   history/         plate-YYYY-MM-DD-HHMM.md, one per run, so two runs on one day never overwrite (empty on the first run)
 ```
 
-Find it in this order: a location the user or the routine prompt names (it wins over everything, including a `config.md` inside some other folder), then `$OFF_MY_PLATE_DIR`, then `./plate/` if it already exists, then `~/plate/`. In Claude Duet the workspace is a folder in a connected drive, since Duet cannot read local files; the routine prompt names it. If none exists, say so and run `/setup` (§2e), which creates it at `~/plate`, never in the current project folder, and keeps it out of git. Every `plate/` path in a skill means this workspace, wherever it lives.
+Find it in this order: a location the user or the routine prompt names (it wins over everything, including a `config.md` inside some other folder), then the `OFF_MY_PLATE_DIR` environment variable, then `./plate/` if it already exists, then `~/plate/`. In Claude Duet the workspace is a folder in a connected drive, since Duet cannot read local files; the routine prompt names it. If none exists, say so and run `/setup` (§2e), which creates it at `~/plate`, never in the current project folder, and keeps it out of git. Every `plate/` path in a skill means this workspace, wherever it lives.
 
 Never ask for something the workspace already answers. Ask at most 3 questions per run, all in one message, ranked by how much the answer changes the Plate. If the human is away, proceed on labeled assumptions. Never silently overwrite a workspace file other than `plate.md`: append, or show the change first. Template tables ship one blank row (`PR-01`, `G-01`, `W-01`, `L-01`): fill that row first, then append.
 
 ## 2b. The counted checks
 
-This edition ships no scripts. Everything is Markdown, so it runs the same in Claude Code, Cowork, and Claude Duet, with or without a shell. The counting is yours, done with the written procedures below. Work each one step by step, write down what you counted, and cite it (`due check:`, `repeat check:`). Never skip one because the answer feels obvious: these are the checks a tired eye gets wrong. (The scripted edition, which does this counting in code, is on GitHub: github.com/InspiredSpitfire/adhd-off-my-plate.)
+This edition ships no scripts. Everything is Markdown, so it runs the same in Claude Code, Cowork, and Claude Duet, with or without a shell. The counting is yours, done with the written procedures below. Work each one step by step, write down what you counted, and cite it (`due check:`, `repeat check:`). Never skip one because the answer feels obvious: these are the checks a tired eye gets wrong. (The scripted edition, which does this counting in code, is on GitHub.)
 
 | Check | What it decides | Who runs it |
 |---|---|---|
@@ -40,7 +40,7 @@ This edition ships no scripts. Everything is Markdown, so it runs the same in Cl
 | §2d, the repeat check, avoided mode | what has sat on 3 or more Plates | `whats-missing` check 8 |
 | §2e, setup | creates the workspace, never overwrites | `/setup` |
 
-Plugin paths: skills refer to the plugin root as `${CLAUDE_PLUGIN_ROOT}`. If that variable is unset in the runtime, the plugin root is the directory two levels above any skill's `SKILL.md` (the skill's base directory is shown when it loads).
+Plugin paths: `RULES.md` sits at the plugin root, which is the folder that holds `skills/`: two levels above a skill's base directory, which is shown when the skill loads. Commands and the reviewer agent are not shown where they live: a command loads a skill first, and the skill tells the reviewer the plugin root.
 
 ## 2c. The due check
 
@@ -64,10 +64,10 @@ A chief of staff who repeats itself every morning gets ignored. Past Plates live
 
 ## 2e. Setup
 
-1. **Where.** The path the human names; otherwise `$OFF_MY_PLATE_DIR` if the runtime can read it; otherwise `~/plate`. Never the current project folder unless the human names it.
+1. **Where.** The path the human names; otherwise the `OFF_MY_PLATE_DIR` environment variable if the runtime can read it; otherwise `~/plate`. Never the current project folder unless the human names it.
 2. **Copy, never overwrite.** For each file in the plugin's `templates/` folder (`config.md`, `plate.md`, `later.md`, `projects.md`, `graveyard.md`, `waiting-on.md`, `parking-lot.md`), write a copy into the workspace only if no file of that name is there. Never merge into an existing file. Report `Created: <files>` and `Kept as is: <N> file(s)`. `drafts/`, `notes/`, and `history/` are made the first time a file lands in them.
-3. **Keep it out of git.** With a shell, run `git -C <workspace> rev-parse --show-toplevel`. If the workspace sits inside a repo and `git check-ignore` does not already cover it, append two lines to that repo's `.gitignore`: `# Off My Plate workspace: personal, never commit` and the workspace path relative to the repo root, ending in `/`. If the workspace is the repo root itself, write nothing and warn that nothing there is ignored; suggest another folder. Without a shell, say the git check was skipped.
-4. **Next.** On a new workspace: answer the three ★ questions in `config.md`. If it is not at `~/plate`, tell the human to set `OFF_MY_PLATE_DIR` to its path so scheduled runs find it.
+3. **Keep it out of git.** With a shell, ask git for the top folder of the repo that holds the workspace. If the workspace sits inside a repo and git does not already ignore it, append two lines to that repo's git ignore file: `# Off My Plate workspace: personal, never commit` and the workspace path relative to the repo root, ending in `/`. If the workspace is the repo root itself, write nothing and warn that nothing there is ignored; suggest another folder. Without a shell, say the git check was skipped.
+4. **Next.** On a new workspace: answer the three ★ questions in `config.md`. If it is not at `~/plate`, tell the human to name that folder in the routine prompt, or set the `OFF_MY_PLATE_DIR` environment variable to it, so scheduled runs find it.
 
 ## 3. The Plate
 

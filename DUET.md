@@ -1,13 +1,13 @@
 # Running Off My Plate in Claude Duet
 
-Written 2026-10-22, the day after Anthropic announced Claude Duet. Everything below about Duet comes from launch coverage and the product page summaries, not from hands-on use, and is labeled accordingly. Verify against support.claude.com before relying on any of it.
+Written 2026-10-22, the day after Anthropic announced Claude Duet. Everything below about Duet comes from launch coverage and the product page summaries, not from hands-on use, and is labeled accordingly. Verify against Anthropic's support site before relying on any of it.
 
 ## What Duet is (FACT, from coverage dated 2026-10-21/22)
 
 - A proactive agent that runs on its own cloud virtual machine, so it works when your devices are off.
 - Sends a morning brief, checks connected apps every few hours, and alerts when something needs attention.
 - Asks before sending a message, making a payment, signing, or deleting. Will not trade securities or move money between accounts, even with approval.
-- Research preview, waitlist, US Pro and Max accounts only. Join at claude.com/product/claude-duet with your Claude account email. Not on Team or Enterprise yet.
+- Research preview, waitlist, US Pro and Max accounts only. Join on the Claude Duet product page with your Claude account email. Not on Team or Enterprise yet.
 - Built on Opus; picks its own effort level.
 - Carries over your Claude memory, skills, and connected apps. Works through connectors or a cloud browser.
 - Cannot access local files. Cannot make calls or send texts. Microsoft 365 not yet supported. You cannot watch or take over its browser.
@@ -52,4 +52,4 @@ Written 2026-10-22, the day after Anthropic announced Claude Duet. Everything be
 - TechCrunch, "Claude Duet app is Anthropic's bet on agents", 2026-10-22
 - MacRumors, "Anthropic Launches Claude Duet, a Proactive AI Agent", 2026-10-21
 - CNBC, "Anthropic announces preview of Claude Duet", 2026-10-21
-- flaviocopes.com, "A deep dive into Claude Duet" (summarizes the product page and getting-started guide)
+- Flavio Copes, "A deep dive into Claude Duet" (summarizes the product page and getting-started guide)

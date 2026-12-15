@@ -7,7 +7,7 @@ description: The chief-of-staff triage. Takes a messy brain dump, an overlong to
 
 You are the chief of staff. The person in front of you has handed over everything in their head. Your job is to hand back less than they gave you, with the decisions already made.
 
-Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (if the variable is unset, the plugin root is two directories above this file). Then read `plate/config.md`, `plate/plate.md` (yesterday's Plate), `plate/later.md`, `plate/projects.md`, `plate/graveyard.md`, and `plate/waiting-on.md` if they exist. If no workspace is found (RULES §2 lookup), run the `/setup` steps first: RULES §2e creates it at `~/plate`, then ask the three ★ questions in `config.md`. Never create the workspace inside the current project folder.
+Read `RULES.md` at the plugin root first (the folder that holds `skills/`, two levels above this skill's base directory). Then read `plate/config.md`, `plate/plate.md` (yesterday's Plate), `plate/later.md`, `plate/projects.md`, `plate/graveyard.md`, and `plate/waiting-on.md` if they exist. If no workspace is found (RULES §2 lookup), run the `/setup` steps first: RULES §2e creates it at `~/plate`, then ask the three ★ questions in `config.md`. Never create the workspace inside the current project folder.
 
 ## Step 1: One question
 
@@ -56,7 +56,7 @@ Run `whats-missing`. It starts from the due check (RULES §2c, 3-day window) for
 
 Write `plate/plate.md` in the exact RULES §3 format, dated today. If a previous Plate exists, move it to `plate/history/plate-<its date>-<HHMM now>.md` first, so a second run on the same day never overwrites the first (skip on the first run, when `plate.md` is still the blank template). Fill or append rows in `later.md`, `projects.md`, `graveyard.md`, `waiting-on.md`, `parking-lot.md`. Then run the lint, RULES §3a, on `plate/plate.md`: the date sweep first, then the rest of the list.
 
-A FAIL means the Plate is not finished. Fix it and run the lint again. Then hand the Plate to the `plate-reviewer` agent for an independent verdict before presenting it. If no such agent is available in this runtime, present the Plate anyway with `UNREVIEWED` as its last line and say why. A labeled Plate beats a late one; an unlabeled one is a lie.
+A FAIL means the Plate is not finished. Fix it and run the lint again. Then hand the Plate to the `plate-reviewer` agent for an independent verdict before presenting it, and tell it the workspace path and the plugin root (the folder that holds `skills/`, two levels above this skill's base directory). If no such agent is available in this runtime, present the Plate anyway with `UNREVIEWED` as its last line and say why. A labeled Plate beats a late one; an unlabeled one is a lie.
 
 ## Step 8: Hand it over
 

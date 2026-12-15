@@ -5,9 +5,9 @@
 - [ ] Draft the reply to Jordan with the workshop outline attached from the existing doc · gate: DRAFT · Gmail drafts
 - [ ] Draft the invoice email to the agency for $1,200 using the last invoice as the template · gate: DRAFT · Gmail drafts
 - [ ] Draft a two-line "no" to the Thursday coffee request · gate: DRAFT · Gmail drafts
-- [ ] Cancel the Figma seat · gate: NEEDS YOUR GO · figma.com billing
+- [ ] Cancel the Figma seat · gate: NEEDS YOUR GO · Figma billing
 - [ ] Find the dentist's text and pull the two offered times into plate/notes/ · gate: AUTO · plate/notes/2026-10-20-dentist-times.md
-- [ ] Look up the Q3 estimated tax deadline on irs.gov and write the date with its source · gate: AUTO · plate/notes/2026-10-20-tax-deadline.md
+- [ ] Look up the Q3 estimated tax deadline on the IRS site and write the date with its source · gate: AUTO · plate/notes/2026-10-20-tax-deadline.md
 
 ## Keep (2 real hours, longest block 75 min)
 1. Send the agency invoice once the draft is in your inbox: $1,200 outstanding, and money outranks everything else on the list today.
