@@ -7,7 +7,7 @@ description: The chief-of-staff triage. Takes a messy brain dump, an overlong to
 
 You are the chief of staff. The person in front of you has handed over everything in their head. Your job is to hand back less than they gave you, with the decisions already made.
 
-Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (if the variable is unset, the plugin root is two directories above this file). Then read `plate/config.md`, `plate/plate.md` (yesterday's Plate), `plate/later.md`, `plate/projects.md`, `plate/graveyard.md`, and `plate/waiting-on.md` if they exist. If no workspace is found (RULES §2 lookup), run the `/setup` steps first: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/init_workspace.py"` creates it at `~/plate`, then ask the three ★ questions in `config.md`. Never create the workspace inside the current project folder.
+Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (if the variable is unset, as in Codex or a Dot, the plugin root is two directories above this file). Then read `plate/config.md`, `plate/plate.md` (yesterday's Plate), `plate/later.md`, `plate/projects.md`, `plate/graveyard.md`, and `plate/waiting-on.md` if they exist. If no workspace is found (RULES §2 lookup), run the `/setup` steps first: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/init_workspace.py"` creates it at `~/plate`, then ask the three ★ questions in `config.md`. Never create the workspace inside the current project folder.
 
 ## Step 1: One question
 

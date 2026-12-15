@@ -5,7 +5,7 @@ description: The gap finder. Cross-references the brain dump, the inbox, the cal
 
 # What's missing
 
-Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (§9, evidence labels), then every workspace file. This skill is only as good as the cross-reference, so read all of it.
+Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (if the variable is unset, as in Codex or a Dot, the plugin root is two directories above this file) (§9, evidence labels), then every workspace file. This skill is only as good as the cross-reference, so read all of it.
 
 ## Start with the scripts
 

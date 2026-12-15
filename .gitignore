@@ -2,3 +2,4 @@
 plate/
 __pycache__/
 evals/runs/
+dist/

@@ -5,7 +5,7 @@ description: The guilt-free drop audit. Walks a to-do list or project list and n
 
 # Let it go
 
-Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (§7, letting go), then `plate/config.md`, `plate/graveyard.md`, and `plate/projects.md`.
+Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (if the variable is unset, as in Codex or a Dot, the plugin root is two directories above this file) (§7, letting go), then `plate/config.md`, `plate/graveyard.md`, and `plate/projects.md`.
 
 ## The three questions, per item
 

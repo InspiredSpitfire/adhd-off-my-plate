@@ -2,6 +2,22 @@
 
 All notable changes to this plugin. Dates are release dates.
 
+## [0.3.1] - 2026-12-15
+
+### Added
+- `scripts/build_openai_plugin.py`: a preflight on the Codex manifest, the marketplace entry, and all eight skills (the rules listed in the script, not OpenAI's full validator), which then builds `dist/adhd-off-my-plate-<version>-openai.zip` for a ChatGPT plugin directory submission or a workspace upload. That ZIP is how a Dot gets the plugin: a Dot has no installer of its own. The ZIP leaves out hooks, Claude Code commands, the reviewer agent, and the eval and sandbox folders. Built and unpacked locally; not yet uploaded anywhere, and not run inside a Dot.
+- INSTALL.md: a tested Codex section and a ChatGPT and Dots section.
+
+### Fixed
+- Codex manifest: `interface.shortDescription` was 35 characters against a limit of 30, and the two required icons (`composerIcon`, `logo`) were missing. `assets/icon.png` is a copy of the listing icon.
+- Six skills named `${CLAUDE_PLUGIN_ROOT}` with no fallback, a variable only Claude Code sets. Each now says where the plugin root is when it is unset. Codex was already finding it; now it does not have to guess.
+
+### Tested
+- Codex CLI 0.174 on macOS, 2026-12-08: marketplace add, install, skills loading, and `plate_lint.py` passing from Codex's installed 0.3.0 copy. A `plate-triage` run on the sample brain dump from the unpacked 0.3.1 ZIP produced a Plate that passed the lint.
+
+### Changed
+- RULES §2b says what each slash command means where commands do not load, and that a Plate with no separate reviewer ends `UNREVIEWED`.
+
 ## [0.3.0] - 2026-11-16
 
 ### Added

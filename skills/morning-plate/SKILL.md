@@ -5,7 +5,7 @@ description: The proactive daily routine - the version of plate-triage built to 
 
 # Morning plate
 
-This is `plate-triage` with the human absent. Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first. Everything in it holds, plus the rules below.
+This is `plate-triage` with the human absent. Read `${CLAUDE_PLUGIN_ROOT}/RULES.md` first (if the variable is unset, as in Codex or a Dot, the plugin root is two directories above this file). Everything in it holds, plus the rules below.
 
 ## Unattended rules
 

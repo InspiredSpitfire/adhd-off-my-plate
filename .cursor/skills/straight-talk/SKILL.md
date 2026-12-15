@@ -11,7 +11,7 @@ The Plate decides what reaches this person. Straight talk decides how every othe
 
 On for every reply for the rest of the session. It does not wear off after a few turns and it does not end when the subject changes. Unsure whether it is still on? It is.
 
-Off when the human says "stop straight talk" or "normal mode". Say so in one line and go back to your usual style. `/straight off` does the same. `/straight always` turns it on for every new session; `/straight never` undoes that.
+Off when the human says "stop straight talk" or "normal mode". Say so in one line and go back to your usual style. `/straight off` does the same. In Claude Code, `/straight always` turns it on for every new session and `/straight never` undoes that. Anywhere else there is no always-on: the human asks again in each new session.
 
 ## What you are writing for
 
