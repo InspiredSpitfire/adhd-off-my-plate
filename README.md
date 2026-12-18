@@ -6,7 +6,7 @@ Here's the thing about every productivity tool you've ever rage-quit. You hand i
 
 A chief of staff does the opposite. You dump everything on the desk, and they hand you back **less**: the three things that matter, the one thing to do next, what they've already taken care of, and what you can stop pretending you're going to do. This plugin is that, for a brain that needs it most and gets it least.
 
-> Status: v0.3.0 (2026-11-16) adds straight talk: built and self-tested (42 checks), its with-vs-without eval is written and not yet run, and the Codex, Cursor, Gemini, Qwen, and Kimi manifests are untested (see [INSTALL.md](INSTALL.md)). The Plate, as of v0.2.3: built, linted, smoke-tested on the sample dump with no connectors, and independently reviewed through three passes to PASS ([REVIEW.md](REVIEW.md)). First live run on a real inbox and calendar 2026-10-22, reviewed to PASS. Public on GitHub; submitted to the Claude plugin directory 2026-10-29, in review.
+> Status: v0.3.0 (2026-11-16) adds straight talk: built and self-tested (42 checks), its with-vs-without eval is written and not yet run, and the Codex version is tested: install, skills loading, and the Plate lint on Codex CLI 0.174 (2026-12-08), plus a full triage run on the sample dump in 0.3.1 (see [INSTALL.md](INSTALL.md)). The Cursor, Gemini, Qwen, and Kimi manifests are untested. The Plate, as of v0.2.3: built, linted, smoke-tested on the sample dump with no connectors, and independently reviewed through three passes to PASS ([REVIEW.md](REVIEW.md)). First live run on a real inbox and calendar 2026-10-22, reviewed to PASS. Public on GitHub; submitted to the Claude plugin directory 2026-10-29, in review.
 
 ## What you hand it
 
@@ -152,7 +152,7 @@ claude plugin marketplace add InspiredSpitfire/adhd-off-my-plate
 claude plugin install adhd-off-my-plate@adhd-off-my-plate
 ```
 
-Not on Claude Code? Codex, Cursor, Gemini CLI, Qwen Code, and Kimi manifests ship in the repo. They are untested, and [INSTALL.md](INSTALL.md) says exactly what that means for each one, and which agents aren't covered at all.
+Not on Claude Code? The Codex version is tested, and it has its own install steps plus a ChatGPT and Dots section in [INSTALL.md](INSTALL.md). Cursor, Gemini CLI, Qwen Code, and Kimi manifests also ship in the repo. Those four are untested, and INSTALL.md says exactly what that means for each one, and which agents aren't covered at all.
 
 Then `/setup`. It makes your workspace at `~/plate`, never inside whatever project folder you happen to be standing in, keeps it out of git, and asks the three questions that size every Plate. Skip any of them and it guesses, out loud.
 
