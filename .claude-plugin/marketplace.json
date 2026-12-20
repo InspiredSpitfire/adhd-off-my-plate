@@ -2,7 +2,8 @@
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "adhd-off-my-plate",
   "owner": {
-    "name": "Inspired Spitfire"
+    "name": "Inspired Spitfire",
+    "email": "sherebels@inspiredspitfire.com"
   },
   "metadata": {
     "description": "ADHD: Off My Plate by Inspired Spitfire."
